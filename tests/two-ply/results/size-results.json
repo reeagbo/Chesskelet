@@ -1,0 +1,62 @@
+[
+  {
+    "name": "reference",
+    "kind": "2ply",
+    "source": "program.asm",
+    "total_bytes": 258,
+    "code_bytes": 214,
+    "data_bytes": 44,
+    "root_mode": 255,
+    "child_mode": 0,
+    "shift": false,
+    "score_offset": 0,
+    "marker_HL": false,
+    "negates_black": true,
+    "ROM_keyboard": true
+  },
+  {
+    "name": "base127",
+    "kind": "2ply",
+    "source": "ChesSkelet-ENSAYO-2niveles-257B-base127.asm",
+    "total_bytes": 257,
+    "code_bytes": 213,
+    "data_bytes": 44,
+    "root_mode": 255,
+    "child_mode": 0,
+    "shift": false,
+    "score_offset": 1,
+    "marker_HL": false,
+    "negates_black": true,
+    "ROM_keyboard": true
+  },
+  {
+    "name": "frontera",
+    "kind": "2ply",
+    "source": "ChesSkelet-ENSAYO-2niveles-257B-frontera-HL.asm",
+    "total_bytes": 257,
+    "code_bytes": 213,
+    "data_bytes": 44,
+    "root_mode": 255,
+    "child_mode": 0,
+    "shift": false,
+    "score_offset": 0,
+    "marker_HL": true,
+    "negates_black": true,
+    "ROM_keyboard": true
+  },
+  {
+    "name": "ambas",
+    "kind": "2ply",
+    "source": "ChesSkelet-ENSAYO-2niveles-256B-frontera-HL-base127.asm",
+    "total_bytes": 256,
+    "code_bytes": 212,
+    "data_bytes": 44,
+    "root_mode": 255,
+    "child_mode": 0,
+    "shift": false,
+    "score_offset": 1,
+    "marker_HL": true,
+    "negates_black": true,
+    "ROM_keyboard": true
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "name": "base127",
+    "coordinate_pairs": 4096,
+    "loaded_pairs": 64,
+    "echo_identical": true
+  },
+  {
+    "name": "frontera",
+    "coordinate_pairs": 4096,
+    "loaded_pairs": 64,
+    "echo_identical": true
+  },
+  {
+    "name": "ambas",
+    "coordinate_pairs": 4096,
+    "loaded_pairs": 64,
+    "echo_identical": true
+  }
+]

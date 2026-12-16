@@ -1,0 +1,26 @@
+[
+  {
+    "name": "base127",
+    "valuation_cases": 3136,
+    "phase_flag_cases": 2048,
+    "all_destinations_and_piece_values": true,
+    "exact_parent_frames": true,
+    "original_coordinate_restored": true
+  },
+  {
+    "name": "frontera",
+    "valuation_cases": 3136,
+    "phase_flag_cases": 2048,
+    "all_destinations_and_piece_values": true,
+    "exact_parent_frames": true,
+    "original_coordinate_restored": true
+  },
+  {
+    "name": "ambas",
+    "valuation_cases": 3136,
+    "phase_flag_cases": 2048,
+    "all_destinations_and_piece_values": true,
+    "exact_parent_frames": true,
+    "original_coordinate_restored": true
+  }
+]

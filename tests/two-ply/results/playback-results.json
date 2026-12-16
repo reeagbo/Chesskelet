@@ -1,0 +1,194 @@
+[
+  {
+    "name": "base127",
+    "loaded_TAP": true,
+    "full_rounds": [
+      [
+        "e2e4",
+        "b8c6"
+      ],
+      [
+        "g1f3",
+        "g8f6"
+      ],
+      [
+        "f3h4",
+        "f6e4"
+      ],
+      [
+        "b1c3",
+        "e4f6"
+      ],
+      [
+        "c3e2",
+        "d7d6"
+      ],
+      [
+        "f2f3",
+        "c8d7"
+      ],
+      [
+        "e2g3",
+        "a8c8"
+      ],
+      [
+        "a2a4",
+        "d7e6"
+      ],
+      [
+        "e1f2",
+        "d8d7"
+      ],
+      [
+        "f3f4",
+        "c8d8"
+      ],
+      [
+        "b2b3",
+        "d8c8"
+      ],
+      [
+        "d2d4",
+        "c8d8"
+      ]
+    ],
+    "board_and_screen_match": true,
+    "input_echo_preserved": true,
+    "physical_ROM_keyboard": true,
+    "IRQ_positions": 20,
+    "real_king_capture_returns": [
+      "white",
+      "black"
+    ],
+    "empty_root_return_checked": true,
+    "interruptions_preserved": true
+  },
+  {
+    "name": "frontera",
+    "loaded_TAP": true,
+    "full_rounds": [
+      [
+        "e2e4",
+        "b8c6"
+      ],
+      [
+        "g1f3",
+        "g8f6"
+      ],
+      [
+        "f3h4",
+        "f6e4"
+      ],
+      [
+        "b1c3",
+        "e4f6"
+      ],
+      [
+        "c3e2",
+        "d7d6"
+      ],
+      [
+        "f2f3",
+        "c8d7"
+      ],
+      [
+        "e2g3",
+        "a8c8"
+      ],
+      [
+        "a2a4",
+        "d7e6"
+      ],
+      [
+        "e1f2",
+        "d8d7"
+      ],
+      [
+        "f3f4",
+        "c8d8"
+      ],
+      [
+        "b2b3",
+        "d8c8"
+      ],
+      [
+        "d2d4",
+        "c8d8"
+      ]
+    ],
+    "board_and_screen_match": true,
+    "input_echo_preserved": true,
+    "physical_ROM_keyboard": true,
+    "IRQ_positions": 20,
+    "real_king_capture_returns": [
+      "white",
+      "black"
+    ],
+    "empty_root_return_checked": true,
+    "interruptions_preserved": true
+  },
+  {
+    "name": "ambas",
+    "loaded_TAP": true,
+    "full_rounds": [
+      [
+        "e2e4",
+        "b8c6"
+      ],
+      [
+        "g1f3",
+        "g8f6"
+      ],
+      [
+        "f3h4",
+        "f6e4"
+      ],
+      [
+        "b1c3",
+        "e4f6"
+      ],
+      [
+        "c3e2",
+        "d7d6"
+      ],
+      [
+        "f2f3",
+        "c8d7"
+      ],
+      [
+        "e2g3",
+        "a8c8"
+      ],
+      [
+        "a2a4",
+        "d7e6"
+      ],
+      [
+        "e1f2",
+        "d8d7"
+      ],
+      [
+        "f3f4",
+        "c8d8"
+      ],
+      [
+        "b2b3",
+        "d8c8"
+      ],
+      [
+        "d2d4",
+        "c8d8"
+      ]
+    ],
+    "board_and_screen_match": true,
+    "input_echo_preserved": true,
+    "physical_ROM_keyboard": true,
+    "IRQ_positions": 20,
+    "real_king_capture_returns": [
+      "white",
+      "black"
+    ],
+    "empty_root_return_checked": true,
+    "interruptions_preserved": true
+  }
+]
