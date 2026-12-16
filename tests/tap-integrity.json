@@ -1,0 +1,30 @@
+[
+  {
+    "tap": "full/chesskelet-323.tap",
+    "sha256": "e6d5e96f2035aa215eeeff858a7fab188c34e5e7f8566a81b193613a93b6c691",
+    "blocks": 4,
+    "checksums_valid": true,
+    "binary_matches": null
+  },
+  {
+    "tap": "tiny/chesskelet-233.tap",
+    "sha256": "28b94f20d6507c7238d2372239e0158d11a0b589bc3a12afabdc71e7d0cb0ca0",
+    "blocks": 4,
+    "checksums_valid": true,
+    "binary_matches": true
+  },
+  {
+    "tap": "two-ply/chesskelet-256.tap",
+    "sha256": "47d3a773ab372fa46f5a5b89151e84c55498383353fed6ac50a98b9eda9d46b5",
+    "blocks": 4,
+    "checksums_valid": true,
+    "binary_matches": true
+  },
+  {
+    "tap": "two-ply/chesskelet-257.tap",
+    "sha256": "00cd4d607fefbde9f397dd2eba99438412c8f5d89059b8532315e76e15d521d4",
+    "blocks": 4,
+    "checksums_valid": true,
+    "binary_matches": true
+  }
+]

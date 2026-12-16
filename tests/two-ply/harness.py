@@ -147,3 +147,4 @@ def round_tests():
         reports.append(dict(name=name,loaded_TAP=True,full_rounds=rounds,board_and_screen_match=True,input_echo_preserved=True,physical_ROM_keyboard=True,IRQ_positions=20,IRQs_accepted=irq_total,real_king_capture_returns=['white','black'],empty_root_return_checked=INFO[name]['kind']=='2ply'))
         print('TAP/physical keyboard/12 rounds/IRQ20/king returns',name,'OK',flush=True)
     save_records('playback-results.json',reports)
+

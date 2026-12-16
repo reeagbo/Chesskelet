@@ -43,3 +43,7 @@ The following SHA-256 values identify the original files as received. Sizes are 
 | `tiny/archive/chesskelet-s1.103.asm` | 266 | 39943 | 40000 | `4462268e8c6c819224f8b201966b28fdbfdc921a0fb41e9de3001afbf07b2ebb` |
 | `full/archive/chesskelet-l1.008.asm` | 353 | 30000 | 30000 | `879ab680ba7c8ebba6713e0285179c18e9b0859dea85c145bf928b63ea5338b3` |
 | `full/archive/chesskelet-l1.103.asm` | 348 | 39943 | 40000 | `e86eadac9f0e12f2698c4761967f5a93e0386b3bd0844075eb6c6158a18baa7a` |
+
+## Restoring the original fixtures
+
+The original binary fixtures, full position datasets and optional release images are retained in `Chesskelet-recovery-v3.zip`. To restore them from that local archive without assembling anything, run `python tests/restore_fixtures.py /path/to/Chesskelet-recovery-v3.zip` from the repository root. Add `--all` for the optional release images. The restoration helper validates SHA-256 against the committed manifest and refuses to overwrite a modified file. The full emulator regression requires these fixtures; the scripts and original result reports are committed separately.

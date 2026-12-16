@@ -1,0 +1,253 @@
+{
+  "source": "ChesSkelet-corta-233B-integrada.asm",
+  "code_bytes": 189,
+  "initialized_data_bytes": 44,
+  "total_bytes": 233,
+  "binary_bytes": 836,
+  "binary_identical_to": "ChesSkelet-ENSAYO-corta-233B-constantes.asm",
+  "binary_sha256": "28168495afecd085bb8b024d3aa4f6da7f530d2e60c74fc8c84807c131eda74c",
+  "marked_code_lines": 35,
+  "tap_identical_to_stable": true,
+  "all_code_lines_commented": true,
+  "unmarked_code_matches_initial": true,
+  "tap_checksums_valid": true,
+  "tap_contains_exact_binary": true,
+  "pasmo_reassembly_verified": true,
+  "format": {
+    "tab_width": 4,
+    "ordinary_instruction_column": 8,
+    "ordinary_comment_column": 24,
+    "generator_instruction_columns": [
+      8,
+      12,
+      16,
+      20
+    ],
+    "comment_columns": {
+      "24": 159,
+      "28": 28,
+      "32": 26,
+      "36": 38,
+      "44": 10
+    },
+    "long_line_comment_columns": [
+      {
+        "line": 368,
+        "instruction": "org (piearh)*256",
+        "comment_column": 28
+      },
+      {
+        "line": 370,
+        "instruction": "org (piearh)*256 + bp",
+        "comment_column": 32
+      },
+      {
+        "line": 372,
+        "instruction": "org (piearh)*256 + bn",
+        "comment_column": 32
+      },
+      {
+        "line": 374,
+        "instruction": "org (piearh)*256 + bb",
+        "comment_column": 32
+      },
+      {
+        "line": 376,
+        "instruction": "org (piearh)*256 + br",
+        "comment_column": 32
+      },
+      {
+        "line": 378,
+        "instruction": "org (piearh)*256 + bq",
+        "comment_column": 32
+      },
+      {
+        "line": 380,
+        "instruction": "org (piearh)*256 + bk",
+        "comment_column": 32
+      },
+      {
+        "line": 383,
+        "instruction": "org (piearh)*256 + wp",
+        "comment_column": 32
+      },
+      {
+        "line": 385,
+        "instruction": "org (piearh)*256 + wn",
+        "comment_column": 32
+      },
+      {
+        "line": 387,
+        "instruction": "org (piearh)*256 + wb",
+        "comment_column": 32
+      },
+      {
+        "line": 389,
+        "instruction": "org (piearh)*256 + wr",
+        "comment_column": 32
+      },
+      {
+        "line": 391,
+        "instruction": "org (piearh)*256 + wq",
+        "comment_column": 32
+      },
+      {
+        "line": 393,
+        "instruction": "org (piearh)*256 + wk",
+        "comment_column": 32
+      },
+      {
+        "line": 399,
+        "instruction": "defb 00, 00, 00, 00, 00, 00, 00, 00",
+        "comment_column": 44
+      },
+      {
+        "line": 400,
+        "instruction": "org boasth*256+$10",
+        "comment_column": 28
+      },
+      {
+        "line": 401,
+        "instruction": "defb 00, 00, 00, 00, 00, 00, 00, 00",
+        "comment_column": 44
+      },
+      {
+        "line": 402,
+        "instruction": "org boasth*256+$20",
+        "comment_column": 28
+      },
+      {
+        "line": 403,
+        "instruction": "defb 00, 00, 00, 00, 00, 00, 00, 00",
+        "comment_column": 44
+      },
+      {
+        "line": 404,
+        "instruction": "org boasth*256+$30",
+        "comment_column": 28
+      },
+      {
+        "line": 405,
+        "instruction": "defb 00, 00, 00, 00, 00, 00, 00, 00",
+        "comment_column": 44
+      },
+      {
+        "line": 406,
+        "instruction": "org boasth*256+$40",
+        "comment_column": 28
+      },
+      {
+        "line": 407,
+        "instruction": "defb 00, 00, 00, 00, 00, 00, 00, 00",
+        "comment_column": 44
+      },
+      {
+        "line": 408,
+        "instruction": "org boasth*256+$50",
+        "comment_column": 28
+      },
+      {
+        "line": 409,
+        "instruction": "defb 00, 00, 00, 00, 00, 00, 00, 00",
+        "comment_column": 44
+      },
+      {
+        "line": 410,
+        "instruction": "org boasth*256+$60",
+        "comment_column": 28
+      },
+      {
+        "line": 411,
+        "instruction": "defb 00, 00, 00, 00, 00, 00, 00, 00",
+        "comment_column": 44
+      },
+      {
+        "line": 412,
+        "instruction": "org boasth*256+$70",
+        "comment_column": 28
+      },
+      {
+        "line": 413,
+        "instruction": "defb 00, 00, 00, 00, 00, 00, 00, 00",
+        "comment_column": 44
+      },
+      {
+        "line": 416,
+        "instruction": "org boasth*256+$00",
+        "comment_column": 28
+      },
+      {
+        "line": 417,
+        "instruction": "defb br, bn, bb, bq, bk, bb, bn, br",
+        "comment_column": 44
+      },
+      {
+        "line": 422,
+        "instruction": "org boasth*256+$70",
+        "comment_column": 28
+      },
+      {
+        "line": 423,
+        "instruction": "defb wr, wn, wb, wq, wk, wb, wn, wr",
+        "comment_column": 44
+      },
+      {
+        "line": 430,
+        "instruction": "org boasth*256+&80+bp",
+        "comment_column": 32
+      },
+      {
+        "line": 432,
+        "instruction": "org boasth*256+&80+bn",
+        "comment_column": 32
+      },
+      {
+        "line": 434,
+        "instruction": "org boasth*256+&80+bb",
+        "comment_column": 32
+      },
+      {
+        "line": 436,
+        "instruction": "org boasth*256+&80+br",
+        "comment_column": 32
+      },
+      {
+        "line": 440,
+        "instruction": "org boasth*256+&80+bk",
+        "comment_column": 32
+      },
+      {
+        "line": 444,
+        "instruction": "org boasth*256+&82",
+        "comment_column": 28
+      },
+      {
+        "line": 446,
+        "instruction": "org boasth*256+&BA",
+        "comment_column": 28
+      },
+      {
+        "line": 447,
+        "instruction": "defb &E1, &F2, &12, &21",
+        "comment_column": 32
+      },
+      {
+        "line": 448,
+        "instruction": "org boasth*256+&F2",
+        "comment_column": 28
+      },
+      {
+        "line": 449,
+        "instruction": "defb &FF, &F0, &F1, &EF",
+        "comment_column": 32
+      },
+      {
+        "line": 452,
+        "instruction": "org (boasth+1)*256",
+        "comment_column": 28
+      }
+    ],
+    "assembler_tokens_unchanged": true,
+    "comment_text_unchanged": true
+  }
+}
