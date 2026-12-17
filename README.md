@@ -2,6 +2,10 @@
 
 A size-oriented chess program for the ZX Spectrum (Z80), by Alex Garcia and contributors. See the preserved source headers for original credits. The objective is minimum program size, with execution speed secondary. This repository is a recovery snapshot, not a new official release.
 
+## Resuming development
+
+Read [WHERE_WE_ARE.md](WHERE_WE_ARE.md) first for the current baseline, decisions and next steps.
+
 ## Editions
 
 | Edition | Source | Status |
